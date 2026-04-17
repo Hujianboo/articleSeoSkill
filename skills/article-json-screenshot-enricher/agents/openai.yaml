@@ -1,0 +1,4 @@
+interface:
+  display_name: "Article JSON Screenshot Enricher"
+  short_description: "Add webpage screenshots to article JSON exports"
+  default_prompt: "Use $article-json-screenshot-enricher to add official webpage screenshots to this article JSON and return the same schema."
